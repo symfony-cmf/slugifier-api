@@ -1,7 +1,7 @@
 Changelog
 =========
 
-2.2.0 (unreleased)
+2.2.0 (19.12.2026)
 ------------------
 
 * Drop support for PHP versions that are no longer maintained. PHP 8.2 or newer is required.

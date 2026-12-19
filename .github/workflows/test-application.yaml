@@ -29,6 +29,8 @@ jobs:
         steps:
             - name: Checkout project
               uses: actions/checkout@v7
+              with:
+                  persist-credentials: false
 
             - name: Install and configure PHP
               uses: shivammathur/setup-php@v2

@@ -63,11 +63,6 @@ $fooSubscriber = new FooSubscriber($slugifier);
 By using the Slugifier package you decouple your application from the slugifier
 implementation.
 
-See also:
-
-* [All Symfony CMF documentation](http://symfony.com/doc/master/cmf/index.html) - complete Symfony CMF reference
-* [Symfony CMF Website](http://cmf.symfony.com/) - introduction, live demo, support and community links
-
 ## FIG Proposal
 
 We [proposed this to FIG](https://groups.google.com/forum/?fromgroups=#!topic/php-fig/J-6s9Wlyk-A)
