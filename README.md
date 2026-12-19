@@ -1,6 +1,6 @@
 # Symfony CMF Slugifier API
 
-[![Build Status](https://travis-ci.org/symfony-cmf/slugifier-api.svg?branch=master)](https://travis-ci.org/symfony-cmf/slugifier-api)
+[![Test application](https://github.com/symfony-cmf/slugifier-api/actions/workflows/test-application.yaml/badge.svg?branch=2.x)](https://github.com/symfony-cmf/slugifier-api/actions/workflows/test-application.yaml)
 [![Latest Stable Version](https://poser.pugx.org/symfony-cmf/slugifier-api/version.png)](https://packagist.org/packages/symfony-cmf/slugifier-api)
 [![Total Downloads](https://poser.pugx.org/symfony-cmf/slugifier-api/d/total.png)](https://packagist.org/packages/symfony-cmf/slugifier-api)
 
@@ -81,9 +81,12 @@ Pull requests are welcome. Please see our
 [CONTRIBUTING](https://github.com/symfony-cmf/symfony-cmf/blob/master/CONTRIBUTING.md)
 guide.
 
-Unit and/or functional tests exist for this bundle. See the
-[Testing documentation](http://symfony.com/doc/master/cmf/components/testing.html)
-for a guide to running the tests.
+To run the tests, install the dependencies and run PHPUnit:
+
+```bash
+composer install
+vendor/bin/phpunit
+```
 
 Thanks to
 [everyone who has contributed](https://github.com/symfony-cmf/RoutingBundle/contributors) already.
