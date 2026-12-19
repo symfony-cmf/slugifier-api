@@ -11,20 +11,15 @@
         }
     ],
     "require": {
-        "php": "^5.6|^7.0|^8.0"
+        "php": "^8.2"
     },
     "require-dev": {
-        "symfony/phpunit-bridge": "^5.2"
+        "phpunit/phpunit": "^11.5 || ^12.0 || ^13.0"
     },
     "autoload": {
         "psr-4": { "Symfony\\Cmf\\Api\\Slugifier\\": "src/" }
     },
     "autoload-dev": {
         "psr-4": { "Symfony\\Cmf\\Api\\Slugifier\\Tests\\": "tests/" }
-    },
-    "extra": {
-        "branch-alias": {
-            "dev-master": "2.0-dev"
-        }
     }
 }
